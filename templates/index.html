@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Escuela Preparatoria Oficial No. 169</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/estilo.css') }}">
+</head>
+
+<body>
+
+<header>
+
+    <h1>Escuela Preparatoria Oficial No. 169</h1>
+
+    <nav>
+        <a href="/">Inicio</a>
+        <a href="/comunidades">Comunidades Virtuales</a>
+        <a href="/proyectos">Proyectos Escolares</a>
+        <a href="/herramientas">Herramientas Colaborativas</a>
+    </nav>
+
+</header>
+
+<section>
+
+<h2>Bienvenidos</h2>
+
+<p>
+La Escuela Preparatoria Oficial No. 169 ofrece una educación de calidad,
+fomentando el desarrollo académico, tecnológico y humano de sus estudiantes.
+</p>
+
+<h2>Galería de la escuela</h2>
+
+<div class="galeria">
+
+<img src="{{ url_for('static', filename='img/escuela1.jpg') }}">
+
+<img src="{{ url_for('static', filename='img/escuela2.jpg') }}">
+
+<img src="{{ url_for('static', filename='img/escuela3.jpg') }}">
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© Escuela Preparatoria Oficial No. 169</p>
+
+</footer>
+
+</body>
+</html>python app.py

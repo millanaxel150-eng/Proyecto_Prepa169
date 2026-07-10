@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Comunidades Virtuales</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/estilo.css') }}">
+</head>
+
+<body>
+
+<header>
+    <h1>Comunidades Virtuales</h1>
+
+    <nav>
+        <a href="/">Inicio</a>
+        <a href="/comunidades">Comunidades Virtuales</a>
+        <a href="/proyectos">Proyectos Escolares</a>
+        <a href="/herramientas">Herramientas Colaborativas</a>
+    </nav>
+</header>
+
+
+<section>
+
+<h2>Identidad Virtual (Social Influencer)</h2>
+
+<img src="{{ url_for('static', filename='img/identidad_virtual.png') }}" width="500">
+
+<br>
+
+<a href="{{ url_for('static', filename='documentos/identidad_virtual.pdf') }}" download>
+Descargar infografía
+</a>
+
+
+<h2>Podcasting</h2>
+
+<img src="{{ url_for('static', filename='img/podcasting.png') }}" width="500">
+
+<br>
+
+<a href="{{ url_for('static', filename='documentos/podcasting.pdf') }}" download>
+Descargar infografía
+</a>
+
+
+<h2>Trabajadores Autónomos (Freelancer / Outsourcing)</h2>
+
+<img src="{{ url_for('static', filename='img/freelancer.png') }}" width="500">
+
+<br>
+
+<a href="{{ url_for('static', filename='documentos/freelancer.pdf') }}" download>
+Descargar infografía
+</a>
+
+
+</section>
+
+
+<footer>
+    <p>© Escuela Preparatoria Oficial No. 169</p>
+</footer>
+
+</body>
+</html>
